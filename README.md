@@ -11,9 +11,22 @@ Fullstack assignment featuring a Next.js 16 client and an Express + MongoDB API 
 
 ### Quick start
 Run mongod on powershell
+Now on a new terminal
 ```bash
   
 cp env.example .env.local
+
+env copy - paste
+
+
+JWT_SECRET=replace-with-strong-secret
+NEXT_PUBLIC_API_URL=http://localhost:4000/api
+API_PORT=4000
+CORS_ORIGINS=http://localhost:3000
+MONGODB_URI=mongodb+srv://aman:hehe@cluster0.v6ixzty.mongodb.net/rbac_dashboard?retryWrites=true&w=majority
+
+
+Then in new powershell terminal
 npm install
 npm run dev
 
